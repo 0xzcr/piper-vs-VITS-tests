@@ -1,0 +1,662 @@
+wavs/clip_00001.wav|Hello, my friend.
+wavs/clip_00002.wav|Welcome to your sleep story.
+wavs/clip_00003.wav|My name is Stephen Dalton.
+wavs/clip_00004.wav|I'm an Irish storyteller.
+wavs/clip_00005.wav|And it's my great privilege
+wavs/clip_00006.wav|to be the voice that you listen to
+wavs/clip_00007.wav|as you go to sleep tonight.
+wavs/clip_00008.wav|I know many of you, if not all of you,
+wavs/clip_00009.wav|love animals. And as a lot of you know,
+wavs/clip_00010.wav|I have a little dog that I love dearly.
+wavs/clip_00011.wav|In fact, you might like to know that
+wavs/clip_00012.wav|he's in the studio with me right now as
+wavs/clip_00013.wav|I record this.
+wavs/clip_00014.wav|And so, after hearing some suggestions
+wavs/clip_00015.wav|from you guys
+wavs/clip_00016.wav|and from talking with my wife, Rebecca,
+wavs/clip_00017.wav|I came up with an idea
+wavs/clip_00018.wav|of writing a very simple story
+wavs/clip_00019.wav|about one man
+wavs/clip_00020.wav|and a dog
+wavs/clip_00021.wav|and about how the dog
+wavs/clip_00022.wav|really brings light into the old man's
+wavs/clip_00023.wav|life.
+wavs/clip_00024.wav|I hope you like it.
+wavs/clip_00025.wav|If you want the video to end at a
+wavs/clip_00026.wav|particular point,
+wavs/clip_00027.wav|YouTube allows you to set a timer in the
+wavs/clip_00028.wav|settings. And don't forget to disable
+wavs/clip_00029.wav|autoplay to avoid ads from upcoming
+wavs/clip_00030.wav|videos.
+wavs/clip_00031.wav|Okay.
+wavs/clip_00032.wav|Let's do the relaxation session now,
+wavs/clip_00033.wav|which will take a few minutes before
+wavs/clip_00034.wav|tonight's sleep story.
+wavs/clip_00035.wav|I'm going to count down from 10
+wavs/clip_00036.wav|to 1.
+wavs/clip_00037.wav|And as I do,
+wavs/clip_00038.wav|allow yourself to let go
+wavs/clip_00039.wav|more
+wavs/clip_00040.wav|and more.
+wavs/clip_00041.wav|10.
+wavs/clip_00042.wav|Feel the support
+wavs/clip_00043.wav|of the bed beneath you
+wavs/clip_00044.wav|or the ground
+wavs/clip_00045.wav|or whatever you might be lying on.
+wavs/clip_00046.wav|And beneath that,
+wavs/clip_00047.wav|feel the constantness
+wavs/clip_00048.wav|of the support of the earth.
+wavs/clip_00049.wav|Feel the solidity,
+wavs/clip_00050.wav|the peace that is offered by the earth.
+wavs/clip_00051.wav|See if that feeling of support
+wavs/clip_00052.wav|can allow you to let go a little more
+wavs/clip_00053.wav|now.
+wavs/clip_00054.wav|9.
+wavs/clip_00055.wav|Feel into your body.
+wavs/clip_00056.wav|Where do you feel tension tonight?
+wavs/clip_00057.wav|Where are you still holding?
+wavs/clip_00058.wav|Maybe in your feet,
+wavs/clip_00059.wav|in your hands,
+wavs/clip_00060.wav|maybe your face,
+wavs/clip_00061.wav|maybe your belly.
+wavs/clip_00062.wav|Just let it go now.
+wavs/clip_00063.wav|Your body has worked hard for you today.
+wavs/clip_00064.wav|Allow it to rest.
+wavs/clip_00065.wav|8.
+wavs/clip_00066.wav|You are safe.
+wavs/clip_00067.wav|You are okay.
+wavs/clip_00068.wav|Soften into that feeling of safety now.
+wavs/clip_00069.wav|Allow my voice
+wavs/clip_00070.wav|to be an anchor of safety.
+wavs/clip_00071.wav|To be safe in the knowledge
+wavs/clip_00072.wav|that my voice will only ever take you
+wavs/clip_00073.wav|to places of safety.
+wavs/clip_00074.wav|7.
+wavs/clip_00075.wav|Know that peace
+wavs/clip_00076.wav|lives within you.
+wavs/clip_00077.wav|It is your constant friend.
+wavs/clip_00078.wav|It is always within you.
+wavs/clip_00079.wav|Just waiting to be seen.
+wavs/clip_00080.wav|It just takes a little bit of searching.
+wavs/clip_00081.wav|A little bit of softening.
+wavs/clip_00082.wav|A little bit of letting go
+wavs/clip_00083.wav|to witness that peace,
+wavs/clip_00084.wav|to feel that peace within you.
+wavs/clip_00085.wav|See if you can start to find it now.
+wavs/clip_00086.wav|6.
+wavs/clip_00087.wav|The day is done.
+wavs/clip_00088.wav|Whatever has been
+wavs/clip_00089.wav|has been.
+wavs/clip_00090.wav|Whatever will be
+wavs/clip_00091.wav|will be.
+wavs/clip_00092.wav|Whatever thoughts you have about the day
+wavs/clip_00093.wav|that just was,
+wavs/clip_00094.wav|just acknowledge them.
+wavs/clip_00095.wav|Don't fight them.
+wavs/clip_00096.wav|And just see them like passing clouds
+wavs/clip_00097.wav|in a starry sky.
+wavs/clip_00098.wav|And let them pass away now.
+wavs/clip_00099.wav|And find yourself more in this moment.
+wavs/clip_00100.wav|And whatever thoughts you might have
+wavs/clip_00101.wav|about the future,
+wavs/clip_00102.wav|you can't act on them now.
+wavs/clip_00103.wav|So, just
+wavs/clip_00104.wav|let them float away, too.
+wavs/clip_00105.wav|5.
+wavs/clip_00106.wav|This
+wavs/clip_00107.wav|is your moment.
+wavs/clip_00108.wav|This is your time.
+wavs/clip_00109.wav|You deserve rest.
+wavs/clip_00110.wav|You deserve peace.
+wavs/clip_00111.wav|Allow that fact
+wavs/clip_00112.wav|to bring about
+wavs/clip_00113.wav|more letting go now.
+wavs/clip_00114.wav|We all deserve rest.
+wavs/clip_00115.wav|And you deserve it as much as anyone
+wavs/clip_00116.wav|else.
+wavs/clip_00117.wav|4.
+wavs/clip_00118.wav|Perhaps allow a little gratitude now
+wavs/clip_00119.wav|for the ability
+wavs/clip_00120.wav|to have this moment,
+wavs/clip_00121.wav|to have the opportunity of rest.
+wavs/clip_00122.wav|You are fortunate.
+wavs/clip_00123.wav|So, enjoy that fact.
+wavs/clip_00124.wav|Settle in
+wavs/clip_00125.wav|to the coziness of this moment.
+wavs/clip_00126.wav|Really indulge now.
+wavs/clip_00127.wav|And enjoy this moment
+wavs/clip_00128.wav|that you are blessed with.
+wavs/clip_00129.wav|3.
+wavs/clip_00130.wav|Begin to engage with your imagination
+wavs/clip_00131.wav|now.
+wavs/clip_00132.wav|Begin to see a beautiful old city
+wavs/clip_00133.wav|about a hundred years ago.
+wavs/clip_00134.wav|And see an old man
+wavs/clip_00135.wav|on his own
+wavs/clip_00136.wav|living in a beautiful, big, old
+wavs/clip_00137.wav|apartment.
+wavs/clip_00138.wav|2.
+wavs/clip_00139.wav|Check in with your body one more time
+wavs/clip_00140.wav|now.
+wavs/clip_00141.wav|Soften anywhere you might be holding.
+wavs/clip_00142.wav|And let go of any tension.
+wavs/clip_00143.wav|1.
+wavs/clip_00144.wav|Completely letting go now
+wavs/clip_00145.wav|as I tell you
+wavs/clip_00146.wav|tonight's sleep story.
+wavs/clip_00147.wav|There once was an old man.
+wavs/clip_00148.wav|He lived about a hundred years ago
+wavs/clip_00149.wav|in a very charming city.
+wavs/clip_00150.wav|One of those cities that
+wavs/clip_00151.wav|people always like to visit
+wavs/clip_00152.wav|to see the museums
+wavs/clip_00153.wav|and the great art.
+wavs/clip_00154.wav|He had moved there in his youth
+wavs/clip_00155.wav|just for that reason.
+wavs/clip_00156.wav|He wanted to create
+wavs/clip_00157.wav|and to find that creative life within
+wavs/clip_00158.wav|him.
+wavs/clip_00159.wav|And he did.
+wavs/clip_00160.wav|That's for certain.
+wavs/clip_00161.wav|He became a great artist.
+wavs/clip_00162.wav|He had great loves.
+wavs/clip_00163.wav|A great life as a creator
+wavs/clip_00164.wav|and lived every second to the fullest.
+wavs/clip_00165.wav|He was kind and generous
+wavs/clip_00166.wav|and gave to so many.
+wavs/clip_00167.wav|He was much sought after in the
+wavs/clip_00168.wav|community
+wavs/clip_00169.wav|not just for his art
+wavs/clip_00170.wav|or his money
+wavs/clip_00171.wav|but for what he brought in spirit.
+wavs/clip_00172.wav|But
+wavs/clip_00173.wav|as time had passed
+wavs/clip_00174.wav|people that he loved moved on
+wavs/clip_00175.wav|or passed on
+wavs/clip_00176.wav|and gradually
+wavs/clip_00177.wav|over time
+wavs/clip_00178.wav|the man felt less like living
+wavs/clip_00179.wav|the full life that he had once lived.
+wavs/clip_00180.wav|He no longer went to the galleries
+wavs/clip_00181.wav|to the cinema
+wavs/clip_00182.wav|to the cafes
+wavs/clip_00183.wav|or engaged with the community.
+wavs/clip_00184.wav|He just
+wavs/clip_00185.wav|stayed inside
+wavs/clip_00186.wav|and did
+wavs/clip_00187.wav|well
+wavs/clip_00188.wav|very little.
+wavs/clip_00189.wav|The only time he left the house
+wavs/clip_00190.wav|was to go to the local corner store
+wavs/clip_00191.wav|and buy his essentials.
+wavs/clip_00192.wav|And even that felt like a big chore.
+wavs/clip_00193.wav|He didn't want to see
+wavs/clip_00194.wav|anybody
+wavs/clip_00195.wav|and he didn't want anybody
+wavs/clip_00196.wav|to see him.
+wavs/clip_00197.wav|Years passed by like this
+wavs/clip_00198.wav|and the man had resigned himself
+wavs/clip_00199.wav|to this existence.
+wavs/clip_00200.wav|Accepting that the best of his life
+wavs/clip_00201.wav|was behind him.
+wavs/clip_00202.wav|The vibrancy of the city
+wavs/clip_00203.wav|with its incessant flow of carriages
+wavs/clip_00204.wav|and murmurs of passersby
+wavs/clip_00205.wav|had become an echo of a life he once
+wavs/clip_00206.wav|knew.
+wavs/clip_00207.wav|The walls of his grand apartment
+wavs/clip_00208.wav|adorned with paintings and sketches
+wavs/clip_00209.wav|were now just remnants
+wavs/clip_00210.wav|of his passionate youth
+wavs/clip_00211.wav|where each stroke of the brush
+wavs/clip_00212.wav|and dab of color
+wavs/clip_00213.wav|were a living testament
+wavs/clip_00214.wav|to his creative spirit.
+wavs/clip_00215.wav|But he would hardly look at them now.
+wavs/clip_00216.wav|He felt unable to most of the time.
+wavs/clip_00217.wav|Then
+wavs/clip_00218.wav|on a particularly brisk winter's evening
+wavs/clip_00219.wav|as the man trudged his way back from the
+wavs/clip_00220.wav|store
+wavs/clip_00221.wav|his coat buttoned high against the cold
+wavs/clip_00222.wav|he felt the weight of his solitude more
+wavs/clip_00223.wav|profoundly.
+wavs/clip_00224.wav|He was as usual avoiding eye contact
+wavs/clip_00225.wav|with everyone around him.
+wavs/clip_00226.wav|The gas lamps above
+wavs/clip_00227.wav|cast a gentle glow on the cobbled
+wavs/clip_00228.wav|streets.
+wavs/clip_00229.wav|And in that glow
+wavs/clip_00230.wav|something
+wavs/clip_00231.wav|very much caught his eye.
+wavs/clip_00232.wav|And it was very much looking back at
+wavs/clip_00233.wav|him.
+wavs/clip_00234.wav|It was
+wavs/clip_00235.wav|a little dog.
+wavs/clip_00236.wav|Now this little dog
+wavs/clip_00237.wav|with a coat as white as snow
+wavs/clip_00238.wav|was quite the contrast
+wavs/clip_00239.wav|to the tall gray-haired elderly man.
+wavs/clip_00240.wav|The dog had such youth
+wavs/clip_00241.wav|and the old man
+wavs/clip_00242.wav|had so little.
+wavs/clip_00243.wav|The dog sat quietly by the side of the
+wavs/clip_00244.wav|street
+wavs/clip_00245.wav|watching the old man
+wavs/clip_00246.wav|with a gentle curiosity.
+wavs/clip_00247.wav|As the man approached
+wavs/clip_00248.wav|the dog wagged its tail softly.
+wavs/clip_00249.wav|A gesture of friendliness
+wavs/clip_00250.wav|in the chilly evening air.
+wavs/clip_00251.wav|The man
+wavs/clip_00252.wav|who had long forgotten the simple joy
+wavs/clip_00253.wav|of an unexpected encounter
+wavs/clip_00254.wav|paused.
+wavs/clip_00255.wav|His heart was touched
+wavs/clip_00256.wav|by the dog's presence.
+wavs/clip_00257.wav|Curiosity piqued
+wavs/clip_00258.wav|the man knelt down
+wavs/clip_00259.wav|extending a cautious hand towards the
+wavs/clip_00260.wav|dog.
+wavs/clip_00261.wav|In response
+wavs/clip_00262.wav|the dog nuzzled into his palm.
+wavs/clip_00263.wav|Its warmth and affection
+wavs/clip_00264.wav|breaking through years of solitude.
+wavs/clip_00265.wav|The man felt a sensation
+wavs/clip_00266.wav|a forgotten sensation
+wavs/clip_00267.wav|stir within him.
+wavs/clip_00268.wav|A sense of connection
+wavs/clip_00269.wav|to another living being.
+wavs/clip_00270.wav|Hesitantly
+wavs/clip_00271.wav|he looked around
+wavs/clip_00272.wav|half expecting the dog's owner to
+wavs/clip_00273.wav|appear.
+wavs/clip_00274.wav|But the street was empty.
+wavs/clip_00275.wav|And it seemed
+wavs/clip_00276.wav|as if the dog had appeared
+wavs/clip_00277.wav|just for him.
+wavs/clip_00278.wav|Over the next few days
+wavs/clip_00279.wav|the man found himself looking forward to
+wavs/clip_00280.wav|his brief trips to the corner store
+wavs/clip_00281.wav|secretly hoping
+wavs/clip_00282.wav|to encounter the little white dog.
+wavs/clip_00283.wav|Like clockwork
+wavs/clip_00284.wav|the dog was there each evening.
+wavs/clip_00285.wav|Its tail wagging in recognition.
+wavs/clip_00286.wav|The man even began bringing treats
+wavs/clip_00287.wav|savoring the few moments of
+wavs/clip_00288.wav|companionship
+wavs/clip_00289.wav|that filled a void
+wavs/clip_00290.wav|he hadn't quite realized
+wavs/clip_00291.wav|was so deep
+wavs/clip_00292.wav|or even in existence.
+wavs/clip_00293.wav|The man began to play with the idea
+wavs/clip_00294.wav|of letting the dog come and live with
+wavs/clip_00295.wav|him.
+wavs/clip_00296.wav|He had more than enough room in his
+wavs/clip_00297.wav|apartment
+wavs/clip_00298.wav|and could do with the company.
+wavs/clip_00299.wav|It really seemed the dog was unattended
+wavs/clip_00300.wav|and probably had no home.
+wavs/clip_00301.wav|But each evening
+wavs/clip_00302.wav|the more reasonable part of him would
+wavs/clip_00303.wav|win out
+wavs/clip_00304.wav|and he would quietly bid good night to
+wavs/clip_00305.wav|the little dog under his breath
+wavs/clip_00306.wav|and quietly climb the steps to his
+wavs/clip_00307.wav|apartment.
+wavs/clip_00308.wav|And each night
+wavs/clip_00309.wav|when he got back inside the apartment
+wavs/clip_00310.wav|it started to feel even bigger and
+wavs/clip_00311.wav|emptier than normal.
+wavs/clip_00312.wav|And each night
+wavs/clip_00313.wav|as he started to settle in to his
+wavs/clip_00314.wav|routine
+wavs/clip_00315.wav|he started to hear a whimpering sound
+wavs/clip_00316.wav|from below his window.
+wavs/clip_00317.wav|And each night
+wavs/clip_00318.wav|it grew louder.
+wavs/clip_00319.wav|And each night
+wavs/clip_00320.wav|he would pull back the heavy velvet
+wavs/clip_00321.wav|curtain
+wavs/clip_00322.wav|and there
+wavs/clip_00323.wav|below his window,
+wavs/clip_00324.wav|sat the little dog,
+wavs/clip_00325.wav|its eyes looking up
+wavs/clip_00326.wav|with a sense of longing and hope.
+wavs/clip_00327.wav|The sight tugged at the man's heart.
+wavs/clip_00328.wav|And on one particularly cold night,
+wavs/clip_00329.wav|as he looked down on the dog,
+wavs/clip_00330.wav|its small frame shivering slightly in
+wavs/clip_00331.wav|the cold night air,
+wavs/clip_00332.wav|he was unable to ignore the call any
+wavs/clip_00333.wav|longer.
+wavs/clip_00334.wav|And so, the man descended the stairs of
+wavs/clip_00335.wav|his apartment,
+wavs/clip_00336.wav|his heart leading him
+wavs/clip_00337.wav|towards a decision
+wavs/clip_00338.wav|that reason alone could not dictate.
+wavs/clip_00339.wav|And opening the front door,
+wavs/clip_00340.wav|he found the little dog still waiting.
+wavs/clip_00341.wav|Its eyes gleaming in the faint light.
+wavs/clip_00342.wav|"Well,
+wavs/clip_00343.wav|it seems we are both in need of a
+wavs/clip_00344.wav|friend."
+wavs/clip_00345.wav|The man said,
+wavs/clip_00346.wav|a gentle smile breaking through
+wavs/clip_00347.wav|his usually reserved demeanor.
+wavs/clip_00348.wav|He stepped aside,
+wavs/clip_00349.wav|inviting the dog
+wavs/clip_00350.wav|into his home
+wavs/clip_00351.wav|and
+wavs/clip_00352.wav|into his life.
+wavs/clip_00353.wav|The first night that the dog stayed in
+wavs/clip_00354.wav|the house
+wavs/clip_00355.wav|was like entering a different world for
+wavs/clip_00356.wav|the little animal.
+wavs/clip_00357.wav|He had indeed grown up on the streets,
+wavs/clip_00358.wav|and it became clearer to the old man
+wavs/clip_00359.wav|once he got the dog inside,
+wavs/clip_00360.wav|that the little dog
+wavs/clip_00361.wav|immediately needed a bath.
+wavs/clip_00362.wav|He filled a basin with warm water
+wavs/clip_00363.wav|and gently coaxed the dog towards it.
+wavs/clip_00364.wav|The dog,
+wavs/clip_00365.wav|hesitant at first,
+wavs/clip_00366.wav|eventually trusted the man's gentle
+wavs/clip_00367.wav|demeanor
+wavs/clip_00368.wav|and allowed itself to be lifted into the
+wavs/clip_00369.wav|basin.
+wavs/clip_00370.wav|As the man carefully bathed the dog,
+wavs/clip_00371.wav|washing away layers of street grime,
+wavs/clip_00372.wav|he spoke softly to the animal,
+wavs/clip_00373.wav|offering words of comfort.
+wavs/clip_00374.wav|The dog relaxed under his touch.
+wavs/clip_00375.wav|Its initial apprehension
+wavs/clip_00376.wav|giving way to enjoyment.
+wavs/clip_00377.wav|The water turned murky,
+wavs/clip_00378.wav|but as it was rinsed away,
+wavs/clip_00379.wav|the dog's true coat,
+wavs/clip_00380.wav|a whiter than white,
+wavs/clip_00381.wav|was revealed.
+wavs/clip_00382.wav|After the bath,
+wavs/clip_00383.wav|the man dried the dog with a soft towel,
+wavs/clip_00384.wav|marveling to himself
+wavs/clip_00385.wav|at how such a simple act of care
+wavs/clip_00386.wav|could be so fulfilling.
+wavs/clip_00387.wav|The dog,
+wavs/clip_00388.wav|now clean and dry,
+wavs/clip_00389.wav|looked up at him with bright,
+wavs/clip_00390.wav|grateful eyes.
+wavs/clip_00391.wav|It was as if, in that moment,
+wavs/clip_00392.wav|an unspoken bond was forged between
+wavs/clip_00393.wav|them,
+wavs/clip_00394.wav|the beginning of a companionship
+wavs/clip_00395.wav|that promised to fill the void
+wavs/clip_00396.wav|in both of their lives.
+wavs/clip_00397.wav|That night,
+wavs/clip_00398.wav|as they both settled in for bed,
+wavs/clip_00399.wav|the dog found a cozy spot
+wavs/clip_00400.wav|at the foot of the man's bed.
+wavs/clip_00401.wav|The old man,
+wavs/clip_00402.wav|watching the dog drift into a peaceful
+wavs/clip_00403.wav|sleep,
+wavs/clip_00404.wav|felt a sense of contentment
+wavs/clip_00405.wav|that he hadn't experienced in years.
+wavs/clip_00406.wav|The presence of the little dog
+wavs/clip_00407.wav|brought a new energy to the apartment,
+wavs/clip_00408.wav|a living warmth
+wavs/clip_00409.wav|that seemed to seep into its very walls.
+wavs/clip_00410.wav|The man had never had a dog before.
+wavs/clip_00411.wav|In fact,
+wavs/clip_00412.wav|he had never really understood
+wavs/clip_00413.wav|the connection
+wavs/clip_00414.wav|between humans and dogs.
+wavs/clip_00415.wav|But for the first time
+wavs/clip_00416.wav|in a very long time,
+wavs/clip_00417.wav|the man was falling asleep
+wavs/clip_00418.wav|with a smile on his face,
+wavs/clip_00419.wav|his heart lighter
+wavs/clip_00420.wav|than it had been in years.
+wavs/clip_00421.wav|The next day,
+wavs/clip_00422.wav|the man felt a new wind of energy.
+wavs/clip_00423.wav|And after a simple breakfast,
+wavs/clip_00424.wav|he made a list of necessities
+wavs/clip_00425.wav|for his new found companion.
+wavs/clip_00426.wav|A collar and leash were at the top,
+wavs/clip_00427.wav|followed by nutritious food,
+wavs/clip_00428.wav|a comfortable bed,
+wavs/clip_00429.wav|and a few toys.
+wavs/clip_00430.wav|Wearing his coat and hat,
+wavs/clip_00431.wav|the man stepped out
+wavs/clip_00432.wav|onto the bustling streets.
+wavs/clip_00433.wav|The dog
+wavs/clip_00434.wav|trotting happily by his side.
+wavs/clip_00435.wav|"Maybe I won't need that leash."
+wavs/clip_00436.wav|The man thought to himself.
+wavs/clip_00437.wav|The dog walks with me everywhere.
+wavs/clip_00438.wav|The city,
+wavs/clip_00439.wav|which had once felt so overwhelming and
+wavs/clip_00440.wav|indifferent,
+wavs/clip_00441.wav|now seemed alive with possibilities.
+wavs/clip_00442.wav|People he passed
+wavs/clip_00443.wav|smiled at the sight of the cheerful
+wavs/clip_00444.wav|little dog,
+wavs/clip_00445.wav|some stopping to pet him,
+wavs/clip_00446.wav|striking up conversations with Mr.
+wavs/clip_00447.wav|Ambrose.
+wavs/clip_00448.wav|Interactions
+wavs/clip_00449.wav|that would have been unthinkable
+wavs/clip_00450.wav|just days ago.
+wavs/clip_00451.wav|Their first stop
+wavs/clip_00452.wav|was a small pet shop.
+wavs/clip_00453.wav|The shopkeeper
+wavs/clip_00454.wav|was a jovial man
+wavs/clip_00455.wav|with a love for all creatures,
+wavs/clip_00456.wav|and he helped the man
+wavs/clip_00457.wav|choose a sturdy collar
+wavs/clip_00458.wav|and a leash just in case,
+wavs/clip_00459.wav|along with a few other essentials.
+wavs/clip_00460.wav|As he shopped,
+wavs/clip_00461.wav|the man felt a sense of belonging,
+wavs/clip_00462.wav|of
+wavs/clip_00463.wav|being part of the world again.
+wavs/clip_00464.wav|The dog, meanwhile,
+wavs/clip_00465.wav|seemed to relish the attention it
+wavs/clip_00466.wav|received from the shopkeeper
+wavs/clip_00467.wav|and other customers.
+wavs/clip_00468.wav|Later,
+wavs/clip_00469.wav|as they walked through a nearby park,
+wavs/clip_00470.wav|the man observed the dog exploring the
+wavs/clip_00471.wav|new environment
+wavs/clip_00472.wav|with wide-eyed wonder.
+wavs/clip_00473.wav|Children playing nearby
+wavs/clip_00474.wav|were drawn to the friendly animal,
+wavs/clip_00475.wav|their laughter filling the air,
+wavs/clip_00476.wav|a sound the man realized
+wavs/clip_00477.wav|he had missed dearly.
+wavs/clip_00478.wav|Watching the dog interact with the world
+wavs/clip_00479.wav|around him,
+wavs/clip_00480.wav|the man felt his own perspective
+wavs/clip_00481.wav|broaden.
+wavs/clip_00482.wav|A new found appreciation
+wavs/clip_00483.wav|for the simple joys of life
+wavs/clip_00484.wav|awakening within him.
+wavs/clip_00485.wav|The man even ran into people
+wavs/clip_00486.wav|that he hadn't seen in years.
+wavs/clip_00487.wav|People that in fact
+wavs/clip_00488.wav|made him feel quite emotional.
+wavs/clip_00489.wav|They brought back memories
+wavs/clip_00490.wav|of times long past.
+wavs/clip_00491.wav|And for the first time in a long time
+wavs/clip_00492.wav|he felt
+wavs/clip_00493.wav|grateful
+wavs/clip_00494.wav|for those times.
+wavs/clip_00495.wav|Not filled with longing for them to
+wavs/clip_00496.wav|return.
+wavs/clip_00497.wav|Nor regret.
+wavs/clip_00498.wav|But grateful that he lived those times.
+wavs/clip_00499.wav|And a sense of acceptance
+wavs/clip_00500.wav|started to descend over him.
+wavs/clip_00501.wav|As he sat and talked with these old
+wavs/clip_00502.wav|friends
+wavs/clip_00503.wav|on this crisp and clear
+wavs/clip_00504.wav|beautiful winter's day.
+wavs/clip_00505.wav|As he walked home with the little dog
+wavs/clip_00506.wav|after planning to meet with those
+wavs/clip_00507.wav|friends again soon.
+wavs/clip_00508.wav|The man
+wavs/clip_00509.wav|breathed in the world in a different
+wavs/clip_00510.wav|way.
+wavs/clip_00511.wav|He saw the little joys
+wavs/clip_00512.wav|that are there for us all to see
+wavs/clip_00513.wav|whenever we want to see them.
+wavs/clip_00514.wav|He saw other human beings
+wavs/clip_00515.wav|with fresh eyes.
+wavs/clip_00516.wav|He saw what might look like just mundane
+wavs/clip_00517.wav|things
+wavs/clip_00518.wav|in an entirely different light.
+wavs/clip_00519.wav|The miracle of existence
+wavs/clip_00520.wav|was enough
+wavs/clip_00521.wav|to put a smile on his face this day.
+wavs/clip_00522.wav|He noticed the beautiful buildings
+wavs/clip_00523.wav|around him.
+wavs/clip_00524.wav|Instead of looking down
+wavs/clip_00525.wav|he now looked up.
+wavs/clip_00526.wav|He saw ornate features on buildings
+wavs/clip_00527.wav|that he hadn't seen in years.
+wavs/clip_00528.wav|The craftsmanship
+wavs/clip_00529.wav|of people
+wavs/clip_00530.wav|made him think of his own art.
+wavs/clip_00531.wav|He saw the horses
+wavs/clip_00532.wav|moving through the streets.
+wavs/clip_00533.wav|He saw the newly invented automobiles
+wavs/clip_00534.wav|appearing now and again.
+wavs/clip_00535.wav|And marveled at such an invention.
+wavs/clip_00536.wav|He saw people laughing.
+wavs/clip_00537.wav|People crying.
+wavs/clip_00538.wav|People hugging.
+wavs/clip_00539.wav|People smiling.
+wavs/clip_00540.wav|People shouting.
+wavs/clip_00541.wav|People loving.
+wavs/clip_00542.wav|And he was amazed
+wavs/clip_00543.wav|at how rich life can be
+wavs/clip_00544.wav|when you open your eyes to it.
+wavs/clip_00545.wav|And the thought came across him
+wavs/clip_00546.wav|that it never hurts to have a little
+wavs/clip_00547.wav|friend
+wavs/clip_00548.wav|helping you along.
+wavs/clip_00549.wav|And as the day came to an end
+wavs/clip_00550.wav|the man
+wavs/clip_00551.wav|and the dog
+wavs/clip_00552.wav|returned home.
+wavs/clip_00553.wav|The man set up a cozy corner for his
+wavs/clip_00554.wav|companion.
+wavs/clip_00555.wav|Complete with a soft bed and toys.
+wavs/clip_00556.wav|The little white dog
+wavs/clip_00557.wav|now officially a part of his life
+wavs/clip_00558.wav|settled into its new home with ease.
+wavs/clip_00559.wav|There was only one thing left.
+wavs/clip_00560.wav|As the man sat in his armchair
+wavs/clip_00561.wav|watching the little dog with a contented
+wavs/clip_00562.wav|heart
+wavs/clip_00563.wav|he realized
+wavs/clip_00564.wav|that he hadn't given the dog
+wavs/clip_00565.wav|a name.
+wavs/clip_00566.wav|And so
+wavs/clip_00567.wav|the man thought it appropriate
+wavs/clip_00568.wav|that he should call the dog
+wavs/clip_00569.wav|after someone else who had given him
+wavs/clip_00570.wav|great joy.
+wavs/clip_00571.wav|His favorite artist of all time.
+wavs/clip_00572.wav|Claude Monet.
+wavs/clip_00573.wav|And so it was
+wavs/clip_00574.wav|that on that winter's day
+wavs/clip_00575.wav|Mr. Ambrose
+wavs/clip_00576.wav|called his dog
+wavs/clip_00577.wav|Claude.
+wavs/clip_00578.wav|Mr. Ambrose and Claude
+wavs/clip_00579.wav|sat
+wavs/clip_00580.wav|by a crackling comforting fire.
+wavs/clip_00581.wav|And Mr. Ambrose read his book.
+wavs/clip_00582.wav|And Claude
+wavs/clip_00583.wav|snuggled on the rug by the fire.
+wavs/clip_00584.wav|And the presence of the little dog by
+wavs/clip_00585.wav|his side
+wavs/clip_00586.wav|brought such a new found warmth
+wavs/clip_00587.wav|to this familiar activity
+wavs/clip_00588.wav|of reading.
+wavs/clip_00589.wav|The book
+wavs/clip_00590.wav|a classic novel
+wavs/clip_00591.wav|that he had been slowly making his way
+wavs/clip_00592.wav|through
+wavs/clip_00593.wav|seemed more engaging now.
+wavs/clip_00594.wav|The words on the page came alive.
+wavs/clip_00595.wav|As if the quiet companionship of the dog
+wavs/clip_00596.wav|had somehow enriched the experience.
+wavs/clip_00597.wav|He found himself chuckling at the
+wavs/clip_00598.wav|humorous parts.
+wavs/clip_00599.wav|And reflecting more deeply on the
+wavs/clip_00600.wav|poignant ones.
+wavs/clip_00601.wav|Every now and then
+wavs/clip_00602.wav|he would glance down at the dog.
+wavs/clip_00603.wav|Who would look back at him
+wavs/clip_00604.wav|with a sort of understanding.
+wavs/clip_00605.wav|As if it too was part of the story.
+wavs/clip_00606.wav|This
+wavs/clip_00607.wav|simple act
+wavs/clip_00608.wav|of sharing space with another living
+wavs/clip_00609.wav|being
+wavs/clip_00610.wav|even in silence
+wavs/clip_00611.wav|brought a sense of fulfillment
+wavs/clip_00612.wav|that had been missing from his life.
+wavs/clip_00613.wav|Mr. Ambrose also noticed
+wavs/clip_00614.wav|that his meals tasted better.
+wavs/clip_00615.wav|The music
+wavs/clip_00616.wav|he occasionally played
+wavs/clip_00617.wav|sounded sweeter.
+wavs/clip_00618.wav|And even the air in his apartment
+wavs/clip_00619.wav|felt fresher.
+wavs/clip_00620.wav|The dog's presence
+wavs/clip_00621.wav|had brought a new energy into his home.
+wavs/clip_00622.wav|Turning mundane moments
+wavs/clip_00623.wav|into small occasions of joy.
+wavs/clip_00624.wav|In the days that followed
+wavs/clip_00625.wav|Mr. Ambrose began to revive old hobbies
+wavs/clip_00626.wav|that he had long set aside.
+wavs/clip_00627.wav|He took out his paintbrushes and
+wavs/clip_00628.wav|canvases.
+wavs/clip_00629.wav|He was inspired to capture the world
+wavs/clip_00630.wav|around him
+wavs/clip_00631.wav|once again.
+wavs/clip_00632.wav|The dog would sit patiently by his side
+wavs/clip_00633.wav|watching
+wavs/clip_00634.wav|as colors and shapes
+wavs/clip_00635.wav|took life on the canvas.
+wavs/clip_00636.wav|It was as if the little dog
+wavs/clip_00637.wav|had not only opened the door back to the
+wavs/clip_00638.wav|world for him
+wavs/clip_00639.wav|but had awakened
+wavs/clip_00640.wav|his entire creative spirit.
+wavs/clip_00641.wav|And each night,
+wavs/clip_00642.wav|as Mr. Ambrose prepared for bed,
+wavs/clip_00643.wav|the dog
+wavs/clip_00644.wav|following him to the bedroom,
+wavs/clip_00645.wav|he realized
+wavs/clip_00646.wav|that he was looking forward to the next
+wavs/clip_00647.wav|days.
+wavs/clip_00648.wav|A feeling he hadn't experienced in a
+wavs/clip_00649.wav|long time.
+wavs/clip_00650.wav|And with the dog curled up at the foot
+wavs/clip_00651.wav|of his bed,
+wavs/clip_00652.wav|in its own little bed,
+wavs/clip_00653.wav|Mr. Ambrose would turn off the light,
+wavs/clip_00654.wav|a gentle smile on his lips.
+wavs/clip_00655.wav|And in the quiet of the night,
+wavs/clip_00656.wav|he understood
+wavs/clip_00657.wav|that life,
+wavs/clip_00658.wav|which had once felt like it was winding
+wavs/clip_00659.wav|down,
+wavs/clip_00660.wav|was now opening new chapters,
+wavs/clip_00661.wav|filled with possibilities,
+wavs/clip_00662.wav|and the friendship
