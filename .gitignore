@@ -1,0 +1,15 @@
+# Local environments and build output
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/_skbuild/
+**/build/
+**/dist/
+
+# Generated desktop metadata
+.DS_Store
+**/.DS_Store
+
+# Large local experiment artifacts are kept locally, not in Git
+piper_workspace_archive_2026-08-24/
