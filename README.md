@@ -27,7 +27,7 @@ Kokoro: <http://127.0.0.1:8766>
 
 ## Layout
 
-- `piper_the_model/piper1-gpl/` — vendored Piper source and VITS trainer.
+- `piper_the_model/piper1-gpl/` — Piper source and VITS trainer submodule.
 - `testing_data/` — female and male training datasets plus transcripts.
 - `piper_workspace_archive_2026-08-24/` — local checkpoints, exported voices,
   generated audio, scripts, and the two browser labs.
