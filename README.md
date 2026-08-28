@@ -8,7 +8,7 @@ inference labs.
 Both labs use the archived environment and assets:
 
 ```bash
-cd /Users/umangsharma/Desktop/piper-vs-VITS-tests
+cd piper-vs-VITS-tests
 
 PYTHONPATH=piper_the_model/piper1-gpl/src \
   piper_workspace_archive_2026-08-24/training/.venv/bin/python \
@@ -18,7 +18,7 @@ PYTHONPATH=piper_the_model/piper1-gpl/src \
 Piper: <http://127.0.0.1:8765>
 
 ```bash
-cd /Users/umangsharma/Desktop/piper-vs-VITS-tests
+cd piper-vs-VITS-tests
 piper_workspace_archive_2026-08-24/training/.venv/bin/python \
   piper_workspace_archive_2026-08-24/kokoro-frontend/kokoro_server.py
 ```
