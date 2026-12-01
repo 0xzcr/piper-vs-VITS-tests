@@ -13,3 +13,7 @@
 
 # Large local experiment artifacts are kept locally, not in Git
 piper_workspace_archive_2026-08-24/
+
+# Voice weights are downloaded, never committed
+*.onnx
+**/kokoro_models/
